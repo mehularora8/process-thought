@@ -304,7 +304,7 @@ export default function Home() {
                 value={prompt}
                 onChange={(e) => setPrompt(e.target.value)}
                 className="w-full h-32 p-4 border border-stone-300 bg-white font-mono text-sm resize-none focus:outline-none focus:border-stone-400"
-                placeholder="Ask or say something..."
+                placeholder="yaba daba doo"
               />
             </div>
 
